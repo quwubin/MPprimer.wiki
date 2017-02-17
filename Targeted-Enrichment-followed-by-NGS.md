@@ -1,5 +1,3 @@
-# MPprimer for Targeted Enrichment followed by NGS
-
 Multiplex PCR primer design is not an easy task. Primers in the tube should be compatible: 1) no non-specific amplicons; 2) no dimers; 3) no hairpins. Besides the quality of primers, the easy-of-use and running time also are key for the program design.
 
 For example, for a 1000 SNPs test project, we need to design 1000 primer pairs in *ONE* tube. That's 2000 primers in total. We need to calculate:
