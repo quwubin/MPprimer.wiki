@@ -8,7 +8,7 @@ For example, for a 1000 SNPs test project, we need to design 1000 primer pairs i
 
 If the candidate primer is not compatible with the primers exists in the tube, we need to redesign and check again. So the number of above are the minimum count. 
 
-## Good news
+## The new program
 
 The new program is available for test. I designed 1063 primer pairs in ONE tube and spend <= 3 days (56 hours). Only one primer pair need to redesign (doesn't work), all other 1062 primer pairs work efficiently and with good uniformity.
 
